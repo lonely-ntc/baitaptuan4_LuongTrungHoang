@@ -1,0 +1,28 @@
+name: baitaptuan4
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.0 <4.0.0' # Giữ nguyên phiên bản bạn đã khai báo
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Thư viện cho Bài tập 3
+  shared_preferences: ^2.2.2
+
+  cupertino_icons: ^1.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # Cập nhật lints
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
